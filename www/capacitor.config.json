@@ -1,0 +1,8 @@
+{
+  "appId": "com.jarvis.mobile.ai",
+  "appName": "JARVIS OS",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
